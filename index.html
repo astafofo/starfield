@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ghost Locator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="particle-container" id="particles"></div>
+    
+    <main class="ritual-container">
+        <header class="terminal-header">
+            <div class="terminal-title">
+                <h1 class="glitch-text">GHOST LOCATOR</h1>
+                <div class="subtitle">Mystical Portal Interface</div>
+            </div>
+        </header>
+
+        <section class="ritual-content">
+            <div class="intro-message" id="introMessage">
+                <p class="ritual-text">
+                    The spirits seek your earthly coordinates to complete the ritual. 
+                    Your presence will be marked in the ethereal realm for this session only.
+                </p>
+            </div>
+
+            <div class="button-container">
+                <button class="glow-button" id="transmitBtn">
+                    <span class="button-text">AWAKE THE SPIRITS</span>
+                    <div class="button-pulse"></div>
+                </button>
+            </div>
+
+            <div class="permission-notice" id="permissionNotice" style="display: none;">
+                <p class="notice-text">This will request your browser's location permission.</p>
+            </div>
+
+            <div class="coordinates-display" id="coordinatesDisplay" style="display: none;">
+                <div class="coordinates-container">
+                    <h2 class="section-title">SOUL COORDINATES LOCKED</h2>
+                    <div class="coordinate-item">
+                        <span class="label">LATITUDE:</span>
+                        <span class="value decrypt-text" id="latitude">--.------</span>
+                    </div>
+                    <div class="coordinate-item">
+                        <span class="label">LONGITUDE:</span>
+                        <span class="value decrypt-text" id="longitude">--.------</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-container" id="mapContainer" style="display: none;">
+                <h2 class="section-title">ETHEREAL VISUALIZATION</h2>
+                <div id="map" class="map-frame"></div>
+            </div>
+
+            <div class="ritual-message" id="ritualMessage" style="display: none;">
+                <p class="mystery-text" id="mysteryText"></p>
+            </div>
+
+            
+            <div class="error-message" id="errorMessage" style="display: none;">
+                <div class="error-content">
+                    <h2 class="error-title">SPIRITS LOST</h2>
+                    <p class="error-text">Request timeout. The connection to the signal was lost.</p>
+                    <p class="error-instruction">Allow location permission to summon the spirits...</p>
+                    <div class="ghost-indicator">
+                        <div class="ghost-eyes">👁️ 👁️</div>
+                        <p class="ghost-text">The ethereal beings are searching for your soul...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
