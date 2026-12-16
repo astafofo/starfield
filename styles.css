@@ -1,0 +1,26 @@
+:root{color-scheme:dark;--ink:#f4f1eb;--muted:#a3a8b3;--accent:#f4c98a}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#070b13;color:var(--ink);font-family:"DM Sans",sans-serif;overflow:hidden}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+.scene{position:relative;z-index:1;min-height:100vh;padding:32px clamp(22px,6vw,88px);display:flex;flex-direction:column;pointer-events:none}
+.topbar,.controls,footer{display:flex;align-items:center;justify-content:space-between}
+.topbar{pointer-events:auto}
+.wordmark{font:500 12px "Consolas",monospace;letter-spacing:.18em;color:var(--ink);text-decoration:none}
+.mark{color:var(--accent);font-size:18px;vertical-align:-2px;margin-right:8px}
+.caption,footer,.eyebrow,.setting,.icon-button{font:400 11px "Consolas",monospace;letter-spacing:.04em;color:var(--muted)}
+.intro{margin:auto 0 auto clamp(0px,12vw,180px);max-width:680px}
+.eyebrow{color:var(--accent);font-size:10px;letter-spacing:.19em}
+h1{font:500 clamp(43px,7vw,88px)/1.07 Georgia,serif;letter-spacing:-.04em;margin:24px 0}
+h1 em{font-weight:500;color:#d7c6a9}
+.lede{font:15px/1.6 "Segoe UI",sans-serif;color:#b5bac2}
+.controls{pointer-events:auto;gap:28px;max-width:650px;margin-left:clamp(0px,12vw,180px);padding:20px 0 30px;border-top:1px solid #ffffff20}
+.setting{display:grid;grid-template-columns:1fr auto;gap:10px 24px;min-width:160px}
+.setting span{color:var(--ink)}
+input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--accent)}
+.icon-button{border:1px solid #ffffff36;background:#121925aa;border-radius:4px;padding:10px 13px;color:var(--ink);cursor:pointer}
+.icon-button:hover{border-color:var(--accent);color:var(--accent)}
+.icon-button span{font-size:10px;margin-left:5px}
+footer{pointer-events:none;border-top:1px solid #ffffff18;padding-top:16px;font-size:10px}
+footer b{color:var(--accent);padding:0 6px}
+@media(max-width:640px){.scene{padding:24px 22px}.caption{display:none}.intro{margin:auto 0}.controls{gap:16px;flex-wrap:wrap;margin-left:0}.setting{min-width:calc(50% - 12px)}.icon-button{margin-left:auto}footer{align-items:flex-start;gap:8px;flex-direction:column}h1{font-size:clamp(42px,12vw,68px)}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}

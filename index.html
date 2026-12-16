@@ -1,79 +1,28 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ghost Locator</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b13">
+  <title>Starfield — a quiet corner of space</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <div class="particle-container" id="particles"></div>
-    
-    <main class="ritual-container">
-        <header class="terminal-header">
-            <div class="terminal-title">
-                <h1 class="glitch-text">GHOST LOCATOR</h1>
-                <div class="subtitle">Mystical Portal Interface</div>
-            </div>
-        </header>
-
-        <section class="ritual-content">
-            <div class="intro-message" id="introMessage">
-                <p class="ritual-text">
-                    The spirits seek your earthly coordinates to complete the ritual. 
-                    Your presence will be marked in the ethereal realm for this session only.
-                </p>
-            </div>
-
-            <div class="button-container">
-                <button class="glow-button" id="transmitBtn">
-                    <span class="button-text">AWAKE THE SPIRITS</span>
-                    <div class="button-pulse"></div>
-                </button>
-            </div>
-
-            <div class="permission-notice" id="permissionNotice" style="display: none;">
-                <p class="notice-text">This will request your browser's location permission.</p>
-            </div>
-
-            <div class="coordinates-display" id="coordinatesDisplay" style="display: none;">
-                <div class="coordinates-container">
-                    <h2 class="section-title">SOUL COORDINATES LOCKED</h2>
-                    <div class="coordinate-item">
-                        <span class="label">LATITUDE:</span>
-                        <span class="value decrypt-text" id="latitude">--.------</span>
-                    </div>
-                    <div class="coordinate-item">
-                        <span class="label">LONGITUDE:</span>
-                        <span class="value decrypt-text" id="longitude">--.------</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="map-container" id="mapContainer" style="display: none;">
-                <h2 class="section-title">ETHEREAL VISUALIZATION</h2>
-                <div id="map" class="map-frame"></div>
-            </div>
-
-            <div class="ritual-message" id="ritualMessage" style="display: none;">
-                <p class="mystery-text" id="mysteryText"></p>
-            </div>
-
-            
-            <div class="error-message" id="errorMessage" style="display: none;">
-                <div class="error-content">
-                    <h2 class="error-title">SPIRITS LOST</h2>
-                    <p class="error-text">Request timeout. The connection to the signal was lost.</p>
-                    <p class="error-instruction">Allow location permission to summon the spirits...</p>
-                    <div class="ghost-indicator">
-                        <div class="ghost-eyes">👁️ 👁️</div>
-                        <p class="ghost-text">The ethereal beings are searching for your soul...</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <script src="script.js"></script>
+  <canvas id="sky" aria-label="Animated starfield"></canvas>
+  <main class="scene">
+    <header class="topbar"><a class="wordmark" href="#" aria-label="Starfield home"><span class="mark">✳</span> STARFIELD</a><span class="caption">A small pause in a loud universe</span></header>
+    <section class="intro">
+      <p class="eyebrow">INTERACTIVE CANVAS STUDY</p>
+      <h1>Somewhere,<br><em>everything is quiet.</em></h1>
+      <p class="lede">Move your cursor through the dark. Take a breath. Stay a while.</p>
+    </section>
+    <section class="controls" aria-label="Animation settings">
+      <label class="setting">Density <span id="density-value">140</span><input id="density" type="range" min="40" max="300" value="140"></label>
+      <label class="setting">Drift <span id="speed-value">1.0×</span><input id="speed" type="range" min="0" max="30" value="10"></label>
+      <button id="fullscreen" class="icon-button" type="button" aria-label="Enter fullscreen">⛶ <span>Fullscreen</span></button>
+    </section>
+    <footer><span>Canvas, a little motion, and the space between.</span><span>Move through the light <b>·</b> click to ripple</span></footer>
+  </main>
 </body>
 </html>
